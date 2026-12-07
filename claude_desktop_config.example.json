@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "claude-mcp-agent-harness": {
+      "command": "python3",
+      "args": ["/path/to/claude-mcp-agent-harness/src/mcp_server.py"],
+      "env": {
+        "MCP_HITL_SECRET": "replace-with-strong-random-secret"
+      }
+    }
+  }
+}
